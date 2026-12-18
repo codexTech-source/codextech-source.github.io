@@ -16,3 +16,23 @@ h2.title{color:#00ff88;margin-bottom:20px}
 .skills{display:flex;flex-wrap:wrap;gap:10px}
 .skills span{background:#15151f;border:1px solid #00ff88;color:#00ff88;padding:8px 15px;border-radius:20px}
 footer{text-align:center;padding:25px;color:#777}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 15px;
+}
+.logo {
+  white-space: nowrap;
+  font-size: 18px;
+}
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+nav a {
+  white-space: nowrap;
+  font-size: 14px;
+}
